@@ -1,0 +1,1 @@
+See the README.md in the source repository for information about configuring the Raspberry Pi and loading the MakeyPiano software.
